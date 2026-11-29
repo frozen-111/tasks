@@ -136,3 +136,204 @@ HTML 文档本质上是一个嵌套结构（DOM 树）
 </html>
 ```
 该示例包含 3 个核心元素：html、body、p。
+
+## 示例解析
+```html
+<p> 元素（段落）
+<p>这是第一个段落。</p>
+定义一个段落，包含文本内容。
+<body> 元素（主体）
+<body>
+  <p>这是第一个段落。</p>
+</body>
+定义页面的主体内容，可以包含多个子元素。
+<html> 元素（根元素）
+<html>
+  <body>
+    <p>这是第一个段落。</p>
+  </body>
+</html>
+```
+整个 HTML 文档的根节点，所有内容都必须包含在其中。
+
+## 关于结束标签
+部分情况下，浏览器会自动补全缺失的结束标签：
+```html
+<p>这是一个段落
+<p>这是另一个段落
+```
+虽然可以正常显示，但不推荐依赖这种行为，可能导致：
+1. 结构错乱
+2. 样式异常
+3. 兼容性问题
+4. HTML 空元素
+空元素是指没有内容的元素，例如：
+```html
+<br>（换行）
+<img>（图片）
+<input>（输入框）
+推荐写法：
+<br />
+```
+这种写法兼容 HTML、XHTML 和 XML，更规范。
+- 最佳实践：使用小写标签
+HTML 标签不区分大小写，但推荐：
+> 统一使用小写标签
+> 符合 W3C 规范
+> 提升代码可读性与一致性
+
+# HTML 属性
+- 属性是 HTML 元素提供的附加信息。
+- 属性通常出现在 HTML 标签的开始标签中，用于定义元素的行为、样式、内容或其他特性。
+- 属性总是以 name="value" 的形式写在标签内，name 是属性的名称，value 是属性的值。
+1. HTML 元素可以设置属性
+2. 属性可以在元素中添加附加信息
+3.属性一般描述于开始标签
+4.属性总是以名称/值对的形式出现，比如：name="value"。
+```html
+属性实例
+HTML 链接由 <a> 标签定义。链接的地址在 href 属性中指定：
+实例
+<a href="http://www.runoob.com">这是一个链接</a>
+```
+## HTML 属性常用引用属性值
+- 属性值应该始终被包括在引号内。
+双引号是最常用的，不过使用单引号也没有问题。
+```html
+使用双引号：
+<a href="https://www.runoob.com">Link</a>
+使用单引号：
+<a href='https://www.runoob.com'>Link</a>
+```
+-属性值包含引号： Link
+
+**提示**: 在某些个别的情况下，比如属性值本身就含有双引号，那么您必须使用单引号，例如：
+```html
+name='John "ShotGun" Nelson'
+或者：
+<a href="https://www.runoob.com?q='search'">Link</a>
+```
+
+**HTML 提示**：使用小写属性
+属性和属性值对大小写不敏感。
+万维网联盟在其 HTML 4 推荐标准中推荐小写的属性/属性值。
+而新版本的 (X)HTML 要求使用小写属性。
+
+## HTML 属性参考手册
+下面列出了适用于大多数 HTML 元素的属性：
+<img width="647" height="651" alt="5f8244ccbe75c8fb5c9a2d6e4fe43514" src="https://github.com/user-attachments/assets/13e014a4-926a-4584-9a48-850d06dcd916" />
+
+## 全局属性
+全局属性是所有 HTML 元素都可以使用的属性。
+```html
+1. id：为元素指定唯一的标识符。
+<div id="header">This is the header</div>
+2. class：为元素指定一个或多个类名，用于 CSS 或 JavaScript 选择。
+<p class="text highlight">This is a highlighted text.</p>
+3. style：用于直接在元素上应用 CSS 样式。
+<p style="color: blue; font-size: 14px;">This is a styled paragraph.</p>
+4. title：为元素提供额外的提示信息，通常在鼠标悬停时显示。
+<abbr title="HyperText Markup Language">HTML</abbr>
+5. data-*：用于存储自定义数据，通常通过 JavaScript 访问。
+<div data-user-id="12345">User Info</div>
+```
+
+## 特定元素的属性
+某些属性仅适用于特定的 HTML 元素。
+```html
+1. href（用于 <a> 和 <link> 元素）：指定链接的目标 URL。
+<a href="https://www.example.com">Visit Example</a>
+2. src（用于 <img>, <script>, <iframe> 等元素）：指定外部资源的 URL。
+<img src="image.jpg" alt="An example image">
+3. alt（用于 <img> 元素）：为图像提供替代文本，当图像无法显示时显示。
+<img src="image.jpg" alt="An example image">
+4. type（用于 <input> 和 <button> 元素）：指定输入控件的类型。
+<input type="text" placeholder="Enter your name">
+5. value（用于 <input>, <button>, <option> 等元素）：指定元素的初始值。
+<input type="text" value="Default Value">
+6. disabled（用于表单元素）：禁用元素，使其不可交互。
+<input type="text" disabled>
+7. checked（用于 <input type="checkbox"> 和 <input type="radio">）：指定复选框或单选按钮是否被选中。
+<input type="checkbox" checked>
+8. placeholder（用于 <input> 和 <textarea> 元素）：在输入框中显示提示文本。
+<input type="text" placeholder="Enter your email">
+9. target（用于 <a> 和 <form> 元素）：指定链接或表单提交的目标窗口或框架。
+<a href="https://www.example.com" target="_blank">Open in new tab</a>
+```
+
+## 布尔属性
+布尔属性是指不需要值的属性，它们的存在即表示 true，不存在则表示 false。
+```html
+1. disabled：禁用元素。
+<input type="text" disabled>
+2. readonly：使输入框只读。
+<input type="text" readonly>
+3. required：指定输入字段为必填项。
+<input type="text" required>
+4. autoplay（用于 <audio> 和 <video> 元素）：自动播放媒体。
+<video src="video.mp4" autoplay></video>
+```
+
+## 自定义属性
+HTML5 引入了 data-* 属性，允许开发者自定义属性来存储额外的数据。
+```html
+data-*：用于存储自定义数据，通常通过 JavaScript 访问。
+<div data-user-id="12345" data-role="admin">User Info</div>
+```
+
+## 事件处理属性
+HTML 元素可以通过事件处理属性来响应特定的事件，如点击、鼠标悬停等。
+```html
+1. onclick：当用户点击元素时触发。
+<button onclick="alert('Button clicked!')">Click Me</button>
+2. onmouseover：当用户将鼠标悬停在元素上时触发。
+<div onmouseover="this.style.backgroundColor='yellow'">Hover over me</div>
+3. onchange：当元素的值发生变化时触发。
+<input type="text" onchange="alert('Value changed!')">
+```
+
+# HTML 标题
+在 HTML 文档中，标题很重要。
+```html
+HTML 标题
+标题（Heading）是通过 <h1> - <h6> 标签进行定义的。
+<h1> 定义最大的标题。 <h6> 定义最小的标题。
+
+实例
+<h1>这是一个标题。</h1>
+<h2>这是一个标题。</h2>
+<h3>这是一个标题。</h3>
+```
+
+## 标题很重要
+请确保将 HTML 标题 标签只用于标题。不要仅仅是为了生成粗体或大号的文本而使用标题。
+搜索引擎使用标题为您的网页的结构和内容编制索引。
+因为用户可以通过标题来快速浏览您的网页，所以用标题来呈现文档结构是很重要的。
+应该将 h1 用作主标题（最重要的），其后是 h2（次重要的），再其次是 h3，以此类推。
+
+## HTML 水平线
+```html
+<hr> 标签在 HTML 页面中创建水平线。
+hr 元素可用于分隔内容。
+
+实例
+<p>这是一个段落。</p>
+<hr>
+<p>这是一个段落。</p>
+<hr>
+<p>这是一个段落。</p>
+```
+
+## HTML 注释
+可以将注释插入 HTML 代码中，这样可以提高其可读性，使代码更易被人理解。浏览器会忽略注释，也不会显示它们。
+注释写法如下:
+```html
+实例
+<!-- 这是一个注释 -->
+```
+- 注释: 开始括号之后（左边的括号）需要紧跟一个叹号 ! (英文标点符号)，结束括号之前（右边的括号）不需要，合理地使用注释可以对未来的代码编辑工作产生帮助。
+
+### HTML 提示 - 如何查看源代码
+单击右键，然后选择"查看源文件"（IE）或"查看页面源代码"（Firefox），其他浏览器的做法也是类似的。这么做会打开一个包含页面 HTML 代码的窗口。
+
+## HTML 标签参考手册
