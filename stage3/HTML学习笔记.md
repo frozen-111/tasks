@@ -337,3 +337,273 @@ hr 元素可用于分隔内容。
 单击右键，然后选择"查看源文件"（IE）或"查看页面源代码"（Firefox），其他浏览器的做法也是类似的。这么做会打开一个包含页面 HTML 代码的窗口。
 
 ## HTML 标签参考手册
+<img width="645" height="191" alt="bc9161746088bcbfe6a872561e87dca4" src="https://github.com/user-attachments/assets/274508ee-6ab4-48b3-8119-997891a56296" />
+
+# HTML 段落
+- 段落是通过 <p> 标签定义的。
+```html
+实例
+<p>这是一个段落 </p>
+<p>这是另一个段落</p>
+```
+**注意**：浏览器会自动地在段落的前后添加空行。（</p> 是块级元素）
+**注释**: 在未来的 HTML 版本中，不允许省略结束标签。
+
+## HTML 折行
+```html
+如果您希望在不产生一个新段落的情况下进行换行（新行），请使用 <br> 标签：
+
+实例
+<p>这个<br>段落<br>演示了分行的效果</p>
+尝试一下 »
+<br /> 元素是一个空的 HTML 元素。由于关闭标签没有任何意义，因此它没有结束标签。
+```
+## HTML 输出- 使用提醒
+我们无法确定 HTML 被显示的确切效果。屏幕的大小，以及对窗口的调整都可能导致不同的结果。
+
+对于 HTML，您无法通过在 HTML 代码中添加额外的空格或换行来改变输出的效果。
+
+当显示页面时，浏览器会移除源代码中多余的空格和空行。所有连续的空格或空行都会被算作一个空格。需要注意的是，HTML 代码中的所有连续的空行（换行）也被显示为一个空格。
+
+# HTML文本格式化
+<img width="187" height="143" alt="811a473a1effd0a0db006a7ec68a0bd9" src="https://github.com/user-attachments/assets/9def8dab-5b01-4680-8480-c4a33444d17a" />
+
+## HTML 格式化标签
+```html
+HTML 使用标签 <b>("bold") 与 <i>("italic") 对输出的文本进行格式, 如：粗体 or 斜体
+
+这些HTML标签被称为格式化标签。
+
+Remark	通常标签 <strong> 替换加粗标签 <b> 来使用, <em> 替换 <i>标签使用。
+
+<b> 与<i> 定义粗体或斜体文本。
+
+<strong> 或者 <em>意味着你要呈现的文本是重要的，所以要突出显示。现今所有主要浏览器都能渲染各种效果的字体。不过，未来浏览器可能会支持更好的渲染效果。
+```
+
+## HTML 文本格式化标签
+<img width="650" height="320" alt="d80864337e203601459f5915eaec0beb" src="https://github.com/user-attachments/assets/3ca32fa8-ac8a-47b3-9d55-8912d77a181c" />
+
+## HTML "计算机输出" 标签
+<img width="649" height="194" alt="d89d4476217059def8ff3b5a2c2d4e9c" src="https://github.com/user-attachments/assets/0caab986-dbec-4de8-911e-825c25739fa1" />
+
+## HTML 引文, 引用, 及标签定义
+<img width="649" height="254" alt="53296082426cb9dc14a7f8dfb6a97a66" src="https://github.com/user-attachments/assets/2e693fef-62b0-44b6-b52c-97393b9a17d8" />
+
+# HTML 链接
+- HTML 链接（Anchor）是网页之间跳转的核心部分。
+
+- HTML 使用链接与网络上的另一个文档相连。
+
+- HTML中的链接是一种用于在不同网页之间导航的元素。
+
+1. 链接通常用于将一个网页与另一个网页或资源（如文档、图像、音频文件等）相关联。
+
+2. 链接允许用户在浏览网页时单击文本或图像来跳转到其他位置，从而实现网页之间的互联。
+
+3. HTML 链接 通过 <a> 标签创建，通常用于将用户从一个页面导航到另一个页面、从一个部分跳转到页面中的另一个部分、下载文件、打开电子邮件应用程序或执行 JavaScript 函数等。
+```html
+基本语法
+<a href="URL">链接文本</a>
+1. <a> 标签：定义了一个超链接（anchor）。它是 HTML 中用来创建可点击链接的主要标签。
+2. href 属性：指定目标 URL，当点击链接时，浏览器将导航到此 UR
+```
+<img width="485" height="89" alt="983c97ff0beecb597967666be106d1b7" src="https://github.com/user-attachments/assets/ec5dac82-4dc8-416c-b13d-2769cf8fbd28" />
+
+## HTML 超链接（链接）
+```html
+HTML使用标签 <a> 来设置超文本链接。
+```
+1. 超链接可以是一个字，一个词，或者一组词，也可以是一幅图像，您可以点击这些内容来跳转到新的文档或者当前文档中的某个部分。
+
+2. 当您把鼠标指针移动到网页中的某个链接上时，箭头会变为一只小手。
+
+3. 在标签中使用了 href 属性来描述链接的地址。
+
+### 默认情况下，链接将以以下形式出现在浏览器中：
+- 一个未访问过的链接显示为蓝色字体并带有下划线。
+- 访问过的链接显示为紫色并带有下划线。
+- 点击链接时，链接显示为红色并带有下划线。
+**注意**：如果为这些超链接设置了 CSS 样式，展示样式会根据 CSS 的设定而显示。
+
+## HTML 链接属性
+href 属性描述了链接的目标。
+1. href：定义链接目标。
+这是超链接最重要的属性，用来指定链接的目的地，可以是另一个网页、文件、邮件、电话号码或 JavaScript。
+```html
+实例
+<a href="https://www.example.com">访问 Example</a>
+```
+2. target：定义链接的打开方式。
+_blank: 在新窗口或新标签页中打开链接。
+_self: 在当前窗口或标签页中打开链接（默认）。
+_parent: 在父框架中打开链接。
+_top: 在整个窗口中打开链接，取消任何框架。
+```html
+实例
+<a href="https://www.example.com" target="_blank" rel="noopener">新窗口打开 Example</a>
+```
+3. rel：定义链接与目标页面的关系。
+- nofollow: 表示搜索引擎不应跟踪该链接，常用于外部链接。
+
+- noopener 和 noreferrer: 防止在新标签中打开链接时的安全问题，尤其是使用 target="_blank" 时。
+
+- noopener: 防止新的浏览上下文（页面）访问window.opener属性和open方法。
+
+- noreferrer: 不发送referer header（即不告诉目标网站你从哪里来的）。
+```html
+noopener noreferrer: 同时使用noopener和noreferrer。
+例子: <a href="https://www.example.com" rel="noopener noreferrer">安全链接</a>
+实例
+<a href="https://www.example.com" target="_blank" rel="noopener noreferrer">安全链接</a>
+```
+4. download：提示浏览器下载链接目标而不是导航到该目标。
+如果指定了文件名，浏览器会提示下载并保存为指定文件名。
+```html
+例如：
+实例
+<a href="file.pdf" download="example.pdf">下载文件</a>
+```
+5. title：定义链接的额外信息，当鼠标悬停在链接上时显示的工具提示。
+```html
+实例
+<a href="https://www.example.com" title="访问 Example 网站">访问 Example</a>
+```
+6. id：用于链接锚点，通常在同一页面中跳转到某个特定位置。
+```html
+实例
+<!-- 链接到页面中的某个部分 -->
+<a href="#section1">跳转到第1部分</a>
+<div id="section1">这是第1部分</div>
+```
+7. hreflang: 指定链接的目标URL的语言
+```html
+实例
+<a href="https://www.example.com/es" hreflang="es">访问西班牙语网站</a>
+```
+8. type: 指定链接资源的MIME类型
+```html
+实例
+<a href="style.css" type="text/css">样式表</a>
+```
+9. class: 用于指定元素的类名（CSS中定义）
+```html
+实例
+<a href="https://www.example.com" class="external-link">外部链接</a>
+```
+10. style: 直接在元素上定义CSS样式
+```html
+实例
+<a href="https://www.example.com" style="color: red;">红色链接</a>
+```
+
+**实例**:
+```html
+<a href="https://www.runoob.com/">访问菜鸟教程</a>
+上面这行代码显示为：访问菜鸟教程
+
+点击这个超链接会把用户带到菜鸟教程的首页。
+```
+
+- 提示: "链接文本" 不必一定是文本。图片或其他 HTML 元素都可以成为链接。
+
+**文本链接**：最常见的链接类型是文本链接，它使用 <a> 元素将一段文本转化为可点击的链接，例如：
+```html
+<a href="https://www.example.com">访问示例网站</a>
+```
+**图像链接**：您还可以使用图像作为链接。在这种情况下，<a> 元素包围着 <img> 元素。例如：
+```html
+<a href="https://www.example.com">
+  <img src="example.jpg" alt="示例图片">
+</a>
+```
+**锚点链接**：除了链接到其他网页外，您还可以在同一页面内创建内部链接，这称为锚点链接。要创建锚点链接，需要在目标位置使用 <a> 元素定义一个标记，并使用#符号引用该标记。例如：
+```html
+<a href="#section2">跳转到第二部分</a>
+<!-- 在页面中的某个位置 -->
+<a name="section2"></a>
+```
+**下载链接**：如果您希望链接用于下载文件而不是导航到另一个网页，可以使用 download 属性。例如：
+```html
+<a href="document.pdf" download>下载文档</a>
+```
+
+## HTML 链接 - target 属性
+使用 target 属性，可以定义被链接的文档在何处显示。
+
+下面的这行会在新窗口打开文档：
+```html
+实例
+<a href="https://www.runoob.com/" target="_blank" rel="noopener noreferrer">访问菜鸟教程!</a>
+```
+## HTML 链接- id 属性
+id 属性可用于创建一个 HTML 文档书签。
+
+- 提示: 书签不会以任何特殊方式显示，即在 HTML 页面中是不显示的，所以对于读者来说是隐藏的。
+```html
+实例
+在HTML文档中插入ID:
+
+<a id="tips">有用的提示部分</a>
+在HTML文档中创建一个链接到"有用的提示部分(id="tips"）"：
+
+<a href="#tips">访问有用的提示部分</a>
+或者，从另一个页面创建一个链接到"有用的提示部分(id="tips"）"：
+
+<a href="https://www.runoob.com/html/html-links.html#tips">
+访问有用的提示部分</a>
+```
+
+## 空链接
+以下是常见的几种设置空链接的方法，以及它们之间的区别：
+<img width="644" height="189" alt="8bb9ab212efef2fb755bde3bad92a6fb" src="https://github.com/user-attachments/assets/ab82596b-d6c2-43fb-b58f-9dc599b9545c" />
+
+## 基本的注意事项
+```html
+注释： 请始终将正斜杠添加到子文件夹。假如这样书写链接：href="https://www.runoob.com/html"，就会向服务器产生两次 HTTP 请求。这是因为服务器会添加正斜杠到这个地址，然后创建一个新的请求，就像这样：href="https://www.runoob.com/html/"。
+```
+
+# HTML头部
+Examples
+```html
+查看在线实例
+<title> - 定义了HTML文档的标题
+使用 <title> 标签定义HTML文档的标题
+
+<base> - 定义了所有链接的URL
+使用 <base> 定义页面中所有链接默认的链接目标地址。
+
+<meta> - 提供了HTML文档的meta标记
+使用 <meta> 元素来描述HTML文档的描述，关键词，作者，字符集等。
+```
+## HTML <head> 元素
+```html
+<head> 元素包含了所有的头部标签元素。在 <head>元素中你可以插入脚本（scripts）, 样式文件（CSS），及各种meta信息。
+
+可以添加在头部区域的元素标签为: <title>, <style>, <meta>, <link>, <script>, <noscript> 和 <base>。
+```
+## HTML <title> 元素
+1. <title> 标签定义了不同文档的标题。
+
+2. <title> 在 HTML/XHTML 文档中是必需的。
+
+3. <title> 元素:
+定义了浏览器工具栏的标题
+当网页添加到收藏夹时，显示在收藏夹中的标题
+显示在搜索引擎结果页面的标题
+一个简单的 HTML 文档:
+```html
+实例
+<!DOCTYPE html>
+<html>
+<head> 
+<meta charset="utf-8"> 
+<title>文档标题</title>
+</head>
+ 
+<body>
+文档内容......
+</body>
+ 
+</html>
+```
