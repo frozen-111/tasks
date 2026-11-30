@@ -1,0 +1,158 @@
+HTML引入
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML 常见文本标签练习</title>
+</head>
+<body>
+  <h1>一级标题标签</h1>
+  <h2>二级标题标签</h2>
+  <h3>三级标题标签</h3>
+  <h4>四级标题标签</h4>
+ <p>这是一个段落标签</p>
+ <p>更改文本样式：<b>字体加粗</b> 、<strong>也是字体加粗！</strong>
+    <i>斜体</i>
+    <em>斜体+1</em>
+    <u>下划线</u> 
+    <s>删除线</s>   
+</p>
+<ul>
+    <li>无序列表项1</li>
+    <li>无序列表项2</li>
+</ul>
+<ol>
+    <li>有序列表项1</li>
+    <li>有序列表项2</li>
+</ol>
+
+<h1>table row 表格行</h1>
+<h1>table data 表格数据</h1>
+<h1>table header 表格头</h1>
+<table border="1">
+    <tr>
+        <th>表头1</th>
+        <th>表头2</th>
+    </tr>
+    <tr>
+        <td>单元格1</td>
+        <td>单元格2</td>
+    </tr> 
+    <tr>
+        <td>单元格3</td>
+        <td>单元格4</td>
+    </tr> <tr>
+        <td>单元格5</td>
+        <td>单元格6</td>
+    </tr> <tr>
+        <td>单元格7</td>
+        <td>单元格8</td>
+    </tr>   
+</body>
+
+</html>
+
+
+
+HTML属性
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML 属性练习 </title>
+</head>
+<body>
+    <a href="https://github.com/Kimmy-pqm">这是一个超链接</a>
+    <!-- <br>  //换行 -->
+    <a href="https://github.com/Kimmy-pqm" target="_blank">在新标签页中打开</a>
+    <hr> <!-- //分割线 -->
+     <a href="https://github.com/Kimmy-pqm" target="_self">在当前标签页中打开</a>
+      <a href="https://github.com/Kimmy-pqm" target="_top">在顶层标签页中打开</a>
+      <hr>
+     <img src="sunset.JPG" alt="">
+     <br>
+      <img src="sun.JPG" alt="该图片无法显示">
+      <br>
+       <img src="sunset.JPG" alt="" width="100" height="100">
+</body>
+</html>
+
+
+
+HTML块级标签
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+ <!-- //没啥语义 用于组织内容 用于创建页面的布局结构 -->
+ <div class="nav">
+    <a href="#">链接1</a>
+    <a href="#">链接2</a>
+    <a href="#">链接3</a>
+    <a href="#">链接4</a>、
+    <a href="#">链接5</a>
+   </div>
+
+   <!-- //.div div.nav <div class="nav"></div>
+   //#div div#nav<div id="nav"></div> -->
+   <div class="content">
+    <h1>文章标题</h1>
+    <p>文章内容</p> 
+     <p>文章内容</p>
+     <p>文章内容</p>
+    <p>文章内容</p>
+   </div>
+<!-- //把一小部分文本包装起来，以便于与他们使用css、js行为 -->
+   <span>这是第1个span标签</span>
+    <span>这是第2个span标签</span>
+    <span>这是第3个span标签</span>
+<span>这是第4个span标签</span>
+<hr>
+<span>链接点击这里 <a href="#">链接</a></span>
+</body>
+</html>
+
+
+
+HTML表单
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- //表单的容器 -->
+    <form action="#">
+        <!-- //action规定了表单提交的地址 需要后端给API -->
+        <br>
+        <!-- //type规定了input元素的类型 -->
+        <br>
+        <!-- //label标签用于定义表单控件的标题 代替span -->
+        <br>
+        <label for="username">用户名</label>
+        <input type="text" id="username" placeholder="请输入用户名"><br> <br>
+        <label for="password">密码</label>
+        <input type="password" id="password" placeholder="请输入密码">
+        <br> <br>
+        <label>性别</label>
+    <input type="radio" name="gendar">男
+    <input type="radio" name="gendar">女
+    <input type="radio" name="gendar">其他
+    <br> <br>
+    <label>爱好</label>
+    <input type="checkbox" name="hobbies">唱歌
+    <input type="checkbox" name="hobbies">跳舞
+    <input type="checkbox" name="hobbies">rap
+    <br> <br>
+    <input type="submit" value="提交">
+    </form>
+</body>
+</html>
