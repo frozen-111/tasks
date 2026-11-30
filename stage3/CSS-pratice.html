@@ -1,0 +1,281 @@
+CSS常用属性
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+     .block{
+    background-color: aqua;
+    width: 150px;
+    height: 100px;
+    }
+    .inline{
+        /* 行内元素无法添加高度或者宽度 */
+     background-color: brown;
+    }
+    .inline-block{
+       width: 100px;
+        height: 50px;
+    }   
+    .div-inline{
+        display: inline;
+        background-color:aquamarine;
+    }
+    .span-inline-block{
+        display: inline-block;
+        background-color: blueviolet;
+        width: 300px;
+    }
+    .span-block{
+        display: block;
+        background-color:yellow;
+        width: 300px;
+    /* none 表示不显示 */
+    }
+    </style>
+</head>
+
+<body>
+   <h1 style="font:bolder 50px 'KaiTi';">这是一个font复合属性示例</h1> 
+   <p style="line-height: 40px;">这是一段长文本这是一段长文本这是一段长文本这是一段长文本这是一段长文本这是一段长文本这是一段长文本这是一段长文本这是一段长文本这是一段长文本这是一段长文本这是一段长文本这是一段长文本这是一段长文本这是一段长文本这是一段长文本这是一段长文本</p>
+
+   <div class="block">这是一个块级元素</div>
+     <div class="block">这是一个块级元素</div>
+   <span class="inline">这是一个行内元素</span>
+   <img src="sunset.JPG" alt="" class="inline-block">
+   <img src="sunset.JPG" alt="" class="inline-block">
+   <img src="sunset.JPG" alt="" class="inline-block">
+   <!-- 块级元素 行内元素 行内块元素三者是可以互相转换的 -->
+    <h1>display</h1>
+    <div class="div-inline">这是一个转换成行内元素的div标签</div>
+    <span class="span-inline-block">这是一个转换成行内块元素的span标签</span>
+     <span class="span-block">这是一个转换成块元素的span标签</span>
+</body>
+</html>
+
+
+
+CSS导入方式
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <style>
+        p{
+            color: blue;
+            font-size: 16px;
+        }
+         h2{
+        color: green;
+    }
+    </style>
+</head>
+<body>
+    <p>这是一个应用了css样式的文本</p>
+    <h1 style="color: red; ">这是一个一级标题的标签 使用内联样式</h1>
+<h2>这是一个二级标题的标签 使用内部样式</h2>
+<h3>这是一个三级标题的标签 使用外部样式</h3>
+</body>
+</html>
+
+
+
+CSS定位
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>定位</title>
+    <style>
+        .box1{
+            height: 350px;
+            background-color: aqua;
+        }
+        .box-normal1{
+            width: 100px;
+            height: 100px;
+            background-color: brown;
+        }
+        .box-normal2{
+            width: 100px;
+            height: 100px;
+            background-color: yellow;
+        }
+        .box-relative{
+            width: 100px;
+            height: 100px;
+            background-color: pink;
+            position: relative;
+            left: 50px;
+            right: 50px;
+            top: 50px;
+            bottom: 50px;
+        }
+        .box2{
+            height: 350px;
+            background-color: aquamarine;
+            margin-bottom: 300px;
+        }
+        .box-absolute{
+            width: 100px;
+            height: 100px;
+            background-color: blueviolet;
+            position: absolute;
+            left: 50px;
+        }
+        .box-fixed{
+            width: 100px;
+            height: 100px;
+            background-color: blue;
+            position: fixed;
+            top: 300px;
+            right: 0;
+        }
+    </style>
+</head>
+<body>
+   <h1>相对定位</h1> 
+   <div class="box1">
+    <div class="box-normal1"></div>
+     <div class="box-relative"></div>
+      <div class="box-normal2"></div>
+   </div>
+
+   <h1>绝对定位</h1>
+   <div class="box2">
+    <div class="box-normal1"></div>
+     <div class="box-absolute"></div>
+      <div class="box-normal2"></div>
+   </div>
+<h1>固定定位</h1>
+   <div class="box-fixed"></div>
+</body>
+</html>
+
+
+CSS浮动
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>浮动</title>
+    <style>
+        /* .father::after{
+            content: "";
+            display: block;
+            clear: both;} */
+            /* 伪元素清楚法 */
+        .father{
+            width: 500px;
+            height: 150px;
+            /* 没了高度，父元素会出现坍塌 ，在父元素后再添加元素会出现在父元素内部*/
+            background-color: aquamarine;
+            border: 1px solid brown;
+            /* overflow: hidden;清楚浮动的方式：1.让父元素高度自适应 */
+
+        }
+        .left-son{
+            width: 100px;
+            height: 100px;
+            background-color:yellowgreen;
+            float: left;
+        }
+        .right-son{
+            width: 100px;
+            height: 100px;
+            background-color: yellow;
+            float: right;
+        }
+    </style>
+</head>
+<body>
+   <div class="father">
+     <div class="left-son">左浮动</div>
+     <div class="right-son">右浮动</div>
+   </div> 
+   <p>这是一个段落</p>
+</body>
+</html>
+
+
+CSS盒子模型
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .demo{
+            background-color: aqua;
+            display: inline-block;
+            border: 5px solid yellowgreen;
+            /* 实线solid 虚线dashed 点线dotted 双实线doubled  */
+            padding: 50px;
+            margin: 40px;
+        }
+        .border-demo{
+            background-color: yellow;
+            width: 300px;
+            height: 200px;
+            border-style: solid;
+            border-width: 10px;
+            border-color:blueviolet;
+            border-left:solid     
+        }
+    </style>    
+</head>
+<body>
+<div class="demo">我想放假啊啊啊啊</div> 
+<br>
+<br>
+<br>
+<br>  
+<div class="border-demo">这是一个边框示例</div> 
+</body>
+</html>
+
+
+CSS选择器
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .demo{
+            background-color: aqua;
+            display: inline-block;
+            border: 5px solid yellowgreen;
+            /* 实线solid 虚线dashed 点线dotted 双实线doubled  */
+            padding: 50px;
+            margin: 40px;
+        }
+        .border-demo{
+            background-color: yellow;
+            width: 300px;
+            height: 200px;
+            border-style: solid;
+            border-width: 10px;
+            border-color:blueviolet;
+            border-left:solid     
+        }
+    </style>    
+</head>
+<body>
+<div class="demo">我想放假啊啊啊啊</div> 
+<br>
+<br>
+<br>
+<br>  
+<div class="border-demo">这是一个边框示例</div> 
+</body>
+</html>
