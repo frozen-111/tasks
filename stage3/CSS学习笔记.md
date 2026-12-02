@@ -338,19 +338,19 @@ background-repeat:repeat-x;
 Remark 让背景图像不影响文本的排版
 
 如果你不想让图像平铺，你可以使用 background-repeat 属性:
-
+```html
 实例
 body
 {
 background-image:url('img_tree.png');
 background-repeat:no-repeat;
 }
+```
 
-尝试一下 »
 以上实例中，背景图像与文本显示在同一个位置，为了让页面排版更加合理，不影响文本的阅读，我们可以改变图像的位置。
 
 可以利用 background-position 属性改变图像在背景中的位置:
-
+```html
 实例
 body
 {
@@ -358,24 +358,24 @@ background-image:url('img_tree.png');
 background-repeat:no-repeat;
 background-position:right top;
 }
+```
 
-尝试一下 »
-
-背景- 简写属性
+## 背景- 简写属性
 在以上实例中我们可以看到页面的背景颜色通过了很多的属性来控制。
 
 为了简化这些属性的代码，我们可以将这些属性合并在同一个属性中.
 
 背景颜色的简写属性为 "background":
-
+```html
 实例
 body {background:#ffffff url('img_tree.png') no-repeat right top;}
+```
 
-尝试一下 »
-当使用简写属性时，属性值的顺序为：:
-
+### 当使用简写属性时，属性值的顺序为：:
 background-color
 background-image
 background-repeat
 background-attachment
 background-position
+
+<img width="654" height="253" alt="image" src="https://github.com/user-attachments/assets/9bb9d40e-50e8-4e86-98eb-ceca20a2f4cf" />
